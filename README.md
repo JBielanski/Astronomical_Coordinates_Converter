@@ -7,6 +7,16 @@ Supports:
 - **Right Ascension (RA)**: decimal degrees ↔ hours / minutes / seconds (HMS)
 - **Declination (Dec)**: decimal degrees ↔ degrees / minutes / seconds (DMS)
 
+## Application Preview
+
+### GTK GUI
+
+![Astronomical Coordinate Converter GTK GUI Case 01](Astronomical_Coordinates_Converter/Images/coordinates_converter_gui_01.jpg)
+![Astronomical Coordinate Converter GTK GUI Case 02](Astronomical_Coordinates_Converter/Images/coordinates_converter_gui_02.jpg)
+### CLI
+
+![Astronomical Coordinate Converter CLI Help](Astronomical_Coordinates_Converter/Images/coordinates_converter_cli_help.jpg)
+![Astronomical Coordinate Converter CLI Usage](Astronomical_Coordinates_Converter/Images/coordinates_converter_cli_conversion.jpg)
 ---
 
 ## Directory Structure
@@ -168,4 +178,4 @@ The suite covers:
 
 ## License
 
-See [LICENSE](../LICENSE) in the project root.
+See [LICENSE](LICENSE) in the project root.
