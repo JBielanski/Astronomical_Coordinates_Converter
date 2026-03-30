@@ -11,12 +11,12 @@ Supports:
 
 ### GTK GUI
 
-![Astronomical Coordinate Converter GTK GUI Case 01](Astronomical_Coordinates_Converter/Images/coordinates_converter_gui_01.jpg)
-![Astronomical Coordinate Converter GTK GUI Case 02](Astronomical_Coordinates_Converter/Images/coordinates_converter_gui_02.jpg)
+![Astronomical Coordinate Converter GTK GUI Case 01](Images/coordinates_converter_gui_01.jpg)
+![Astronomical Coordinate Converter GTK GUI Case 02](Images/coordinates_converter_gui_02.jpg)
 ### CLI
 
-![Astronomical Coordinate Converter CLI Help](Astronomical_Coordinates_Converter/Images/coordinates_converter_cli_help.jpg)
-![Astronomical Coordinate Converter CLI Usage](Astronomical_Coordinates_Converter/Images/coordinates_converter_cli_conversion.jpg)
+![Astronomical Coordinate Converter CLI Help](Images/coordinates_converter_cli_help.jpg)
+![Astronomical Coordinate Converter CLI Usage](Images/coordinates_converter_cli_conversion.jpg)
 ---
 
 ## Directory Structure
